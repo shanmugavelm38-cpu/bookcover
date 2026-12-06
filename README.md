@@ -1,5 +1,5 @@
 # Ex.06 Book Front Cover Page Design
-## Date:
+## Date:6-10-26
 ## reg no :26008603
 ## AIM:
 To design a book front cover page using HTML and CSS.
